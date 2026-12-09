@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>THRONOUS | Ropa deportiva para gym</title>
+<meta name="description" content="THRONOUS: ropa deportiva para gym de marcas como Gymshark, YLA y BTD. Elige tu prenda y pídela por WhatsApp.">
+<meta name="theme-color" content="#070b18">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%234d7cff' stroke-width='1.8' stroke-linejoin='round'%3E%3Cpath d='M3 18 5 7l5 5 2-7 2 7 5-5 2 11Z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&family=Unbounded:wght@300;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="progress" id="progress" aria-hidden="true"></div>
+<div class="bg-grid" aria-hidden="true"></div>
+<div class="bg-aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+<!-- ENCABEZADO -->
+<header class="site-header" id="header">
+  <div class="wrap header-row">
+    <a class="logo" href="#inicio" aria-label="THRONOUS, ir al inicio">
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M3 18 5 7l5 5 2-7 2 7 5-5 2 11Z"/></svg>
+      <span>THRONOUS</span>
+    </a>
+
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav">
+      <span class="menu-btn-text">Menú</span>
+    </button>
+
+    <nav class="nav" id="nav" aria-label="Principal">
+      <a href="#catalogo">Catálogo</a>
+      <a href="#beneficios">Beneficios</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#preguntas">Preguntas</a>
+      <a href="#contacto">Contacto</a>
+      <a class="btn btn-solid btn-small" href="#" data-wa="general">Pedir por WhatsApp</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- 1. INICIO -->
+<section class="hero" id="inicio">
+  <canvas class="particles" id="particulas" aria-hidden="true"></canvas>
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="dot"></span> Ropa deportiva para gym</p>
+      <h1>Entrena como un rey.<br><span class="grad">Viste THRONOUS.</span></h1>
+      <p class="hero-sub">Ropa deportiva de las mejores marcas: Gymshark, YLA, BTD y más. Elegancia, rendimiento y estilo futurista en cada prenda.</p>
+      <div class="hero-actions">
+        <a class="btn btn-solid" href="#" data-wa="general">Pedir por WhatsApp</a>
+        <a class="btn btn-line" href="#catalogo">Ver catálogo</a>
+      </div>
+      <dl class="stats">
+        <div><dt data-count="3" data-suffix="+">0</dt><dd>marcas de gym</dd></div>
+        <div><dt data-count-products>0</dt><dd>prendas en catálogo</dd></div>
+        <div><dt>1:1</dt><dd>atención directa</dd></div>
+      </dl>
+    </div>
+
+    <div class="hero-visual" aria-hidden="true">
+      <div class="ring ring-1"></div>
+      <div class="ring ring-2"></div>
+      <div class="ring ring-3"></div>
+      <div class="core">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linejoin="round"><path d="M3 18 5 7l5 5 2-7 2 7 5-5 2 11Z"/></svg>
+      </div>
+      <span class="chip-float c1">Rendimiento</span>
+      <span class="chip-float c2">Estilo</span>
+      <span class="chip-float c3">Disciplina</span>
+    </div>
+  </div>
+  <div class="hero-mark" aria-hidden="true">THRONOUS</div>
+</section>
+
+<!-- MARQUESINA DE MARCAS -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>GYMSHARK</span><span>◆</span><span>YLA</span><span>◆</span><span>BTD</span><span>◆</span><span>THRONOUS</span><span>◆</span>
+    <span>GYMSHARK</span><span>◆</span><span>YLA</span><span>◆</span><span>BTD</span><span>◆</span><span>THRONOUS</span><span>◆</span>
+    <span>GYMSHARK</span><span>◆</span><span>YLA</span><span>◆</span><span>BTD</span><span>◆</span><span>THRONOUS</span><span>◆</span>
+    <span>GYMSHARK</span><span>◆</span><span>YLA</span><span>◆</span><span>BTD</span><span>◆</span><span>THRONOUS</span><span>◆</span>
+  </div>
+</div>
+
+<!-- MARCAS -->
+<section class="section" id="marcas">
+  <div class="wrap">
+    <h2 class="section-title reveal">Nuestras marcas</h2>
+    <div class="brand-grid" id="marcasGrid"></div>
+  </div>
+</section>
+
+<!-- 2. BENEFICIOS -->
+<section class="section" id="beneficios">
+  <div class="wrap">
+    <h2 class="section-title reveal">Hecha para entrenar, pensada para verse bien</h2>
+    <div class="benefits">
+      <article class="reveal">
+        <span class="num">01</span>
+        <h3>Marcas de gym que ya conoces</h3>
+        <p>Reunimos prendas de Gymshark, YLA, BTD y otras marcas deportivas en un solo lugar.</p>
+      </article>
+      <article class="reveal">
+        <span class="num">02</span>
+        <h3>Variedad para cada entrenamiento</h3>
+        <p>Playeras, sudaderas, leggings y shorts para pesas, cardio o para ir directo al gym.</p>
+      </article>
+      <article class="reveal">
+        <span class="num">03</span>
+        <h3>Atención directa</h3>
+        <p>Hablas con nosotros por WhatsApp: resolvemos dudas de tallas y disponibilidad sin intermediarios.</p>
+      </article>
+      <article class="reveal">
+        <span class="num">04</span>
+        <h3>Pedir es rápido</h3>
+        <p>Eliges tu prenda, presionas un botón y el mensaje del pedido ya está escrito.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 3. CATÁLOGO -->
+<section class="section section-tint" id="catalogo">
+  <div class="wrap">
+    <h2 class="section-title reveal">Catálogo</h2>
+
+    <div class="filters reveal">
+      <div class="filter-group" role="group" aria-label="Filtrar por categoría">
+        <span class="filter-label">Categoría</span>
+        <div class="chips" id="filtroCategoria"></div>
+      </div>
+      <div class="filter-group" role="group" aria-label="Filtrar por marca">
+        <span class="filter-label">Marca</span>
+        <div class="chips" id="filtroMarca"></div>
+      </div>
+    </div>
+
+    <p class="results-count" id="conteo" aria-live="polite"></p>
+    <div class="product-grid" id="productos"></div>
+    <p class="empty" id="vacio" hidden>No hay prendas con ese filtro. Prueba con otra categoría o marca.</p>
+  </div>
+</section>
+
+<!-- 4. SOBRE NOSOTROS -->
+<section class="section" id="nosotros">
+  <div class="wrap about">
+    <h2 class="about-lead reveal">Para quienes entrenan en serio y quieren verse a la altura.</h2>
+    <div class="about-body reveal">
+      <p>THRONOUS es una tienda de ropa deportiva para gimnasio. Reunimos prendas de marcas como Gymshark, YLA y BTD para que encuentres en un solo lugar lo que necesitas para entrenar.</p>
+      <p>Creemos que la ropa que usas también es parte de tu disciplina: cómoda para rendir, con estilo para que te sientas bien cada vez que cruzas la puerta del gym.</p>
+      <dl class="values">
+        <div><dt>Disciplina</dt><dd>Entrenar todos los días empieza por sentirte listo.</dd></div>
+        <div><dt>Estilo</dt><dd>Líneas limpias, tonos sobrios y detalles modernos.</dd></div>
+        <div><dt>Rendimiento</dt><dd>Prendas pensadas para moverse sin estorbar.</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- 5. PREGUNTAS FRECUENTES -->
+<section class="section section-tint" id="preguntas">
+  <div class="wrap faq-wrap">
+    <h2 class="section-title reveal">Preguntas frecuentes</h2>
+    <div class="faq reveal" id="faq">
+
+      <div class="faq-item">
+        <h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="r1" id="q1">¿Cómo elijo mi talla?</button></h3>
+        <div class="faq-panel" id="r1" role="region" aria-labelledby="q1"><div><p>Cada marca maneja su propia guía de tallas. Escríbenos por WhatsApp con tu estatura y peso, y te ayudamos a elegir la que mejor te queda.</p></div></div>
+      </div>
+
+      <div class="faq-item">
+        <h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="r2" id="q2">¿Qué marcas manejan?</button></h3>
+        <div class="faq-panel" id="r2" role="region" aria-labelledby="q2"><div><p>Trabajamos con Gymshark, YLA, BTD y otras marcas de ropa deportiva. Si buscas una en especial, pregúntanos.</p></div></div>
+      </div>
+
+      <div class="faq-item">
+        <h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="r3" id="q3">¿Cómo hago mi pedido?</button></h3>
+        <div class="faq-panel" id="r3" role="region" aria-labelledby="q3"><div><p>Elige la prenda en el catálogo y presiona “Pedir por WhatsApp”. Se abre el chat con el mensaje ya escrito; ahí confirmamos disponibilidad y forma de pago.</p></div></div>
+      </div>
+
+      <div class="faq-item">
+        <h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="r4" id="q4">¿Hacen envíos?</button></h3>
+        <div class="faq-panel" id="r4" role="region" aria-labelledby="q4"><div><p>Coordinamos la entrega por WhatsApp según tu ubicación. Escríbenos y te decimos las opciones disponibles.</p></div></div>
+      </div>
+
+      <div class="faq-item">
+        <h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="r5" id="q5">¿Puedo cambiar una prenda si no me queda?</button></h3>
+        <div class="faq-panel" id="r5" role="region" aria-labelledby="q5"><div><p>Escríbenos y revisamos tu caso para encontrar la mejor solución.</p></div></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- 6. CONTACTO -->
+<section class="section" id="contacto">
+  <div class="wrap contact">
+    <div class="contact-info reveal">
+      <h2 class="section-title">Escríbenos</h2>
+      <p>Cuéntanos qué prenda buscas o resuelve tus dudas. Respondemos lo más pronto posible.</p>
+      <a class="btn btn-solid" href="#" data-wa="general">Pedir por WhatsApp</a>
+      <p class="phone">WhatsApp: <a href="https://wa.me/523471116630" target="_blank" rel="noopener">347 111 6630</a></p>
+      <ul class="social">
+        <li><a href="#" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="#" target="_blank" rel="noopener">TikTok</a></li>
+        <li><a href="#" target="_blank" rel="noopener">Facebook</a></li>
+      </ul>
+    </div>
+
+    <form class="form reveal" id="formContacto" novalidate>
+      <div class="field">
+        <label for="nombre">Nombre</label>
+        <input id="nombre" name="nombre" type="text" autocomplete="name" aria-describedby="err-nombre">
+        <span class="error" id="err-nombre" aria-live="polite"></span>
+      </div>
+      <div class="field">
+        <label for="correo">Correo electrónico</label>
+        <input id="correo" name="correo" type="email" autocomplete="email" aria-describedby="err-correo">
+        <span class="error" id="err-correo" aria-live="polite"></span>
+      </div>
+      <div class="field">
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" name="mensaje" rows="5" aria-describedby="err-mensaje"></textarea>
+        <span class="error" id="err-mensaje" aria-live="polite"></span>
+      </div>
+      <button class="btn btn-solid" type="submit">Enviar por WhatsApp</button>
+      <p class="form-ok" id="formOk" role="status" hidden></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-row">
+    <span class="logo logo-footer">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M3 18 5 7l5 5 2-7 2 7 5-5 2 11Z"/></svg>
+      <span>THRONOUS</span>
+    </span>
+    <p>© <span id="anio">2026</span> THRONOUS. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+<dialog class="modal" id="detalle" aria-labelledby="detalleNombre">
+  <button class="modal-x" type="button" data-cerrar aria-label="Cerrar">✕</button>
+  <div class="modal-grid">
+    <div class="modal-vista product-media" id="detalleVista"></div>
+    <div class="modal-info">
+      <span class="product-brand" id="detalleMarca"></span>
+      <h3 id="detalleNombre"></h3>
+      <p class="modal-nota">Elige tu talla y te confirmamos disponibilidad y precio por WhatsApp.</p>
+      <span class="filter-label">Talla</span>
+      <div class="chips" id="detalleTallas"></div>
+      <a class="btn btn-solid" id="detalleWa" href="#" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+    </div>
+  </div>
+</dialog>
+
+<a class="wa-float" href="#" data-wa="general" aria-label="Escribir por WhatsApp">
+  <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.7-5.200A8.500 8.500 0 1 1 21 11.500Z"/><path d="M9 8.500c0 3 2.500 5.500 5.500 5.500l1.200-1.400-1.800-1-.9.700a4 4 0 0 1-1.700-1.700l.7-.9-1-1.800Z"/></svg>
+</a>
+
+<script src="script.js" defer></script>
+</body>
+</html>
